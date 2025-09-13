@@ -1,0 +1,9 @@
+1. Para mudar o nome de todas as palavras iguais no VS Code, pode utilizar os seguintes comandos: 
+Selecionar a palavra e pressionar Ctrl + F2
+Selecionar a palavra, clicar com o botão direito e escolher "change all occurrences"
+Selecionar a palavra e pressionar alt+D
+Selecionar a palavra e pressionar Ctrl + Shift + H
+
+2. Para usar o painel de emojis: 
+Pressione a tecla do logotipo do Windows + . (ponto) durante a entrada de texto
+O teclado de emojis será exibido

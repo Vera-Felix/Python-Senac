@@ -1,0 +1,1 @@
+PEMDAS são as iniciais de: parênteses, expoentes, multiplicação e divisão (mesmo nível) e adição e subtração (mesmo nível).
